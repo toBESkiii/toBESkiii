@@ -13,8 +13,6 @@
 
 I build AI tools that help people make sense of documents and customer data. I’m especially interested in how we check whether a system works, from tracing an answer back to a PDF page to measuring how many customers a churn model misses.
 
-> **Open to a 6–12 month industrial placement** in AI, machine learning or data engineering. I’m based in London and available to start in **April, May or June 2027**.
-
 ## Featured projects
 
 ### [Enterprise Document Intelligence](https://github.com/toBESkiii/enterprise-document-intelligence)
@@ -41,7 +39,6 @@ I joined five tables covering **500 synthetic SaaS accounts** and compared logis
 
 ## Recent MSc coursework
 
-- **Multi-agent insurance assistant** — Built a controller that routes simulated enquiries to benefits and claims agents. Tested how the agents handle valid and unknown claim IDs.
 - **Property sales in England and Wales** — Compared postcode validation rules in a group project covering 9.1 million sales. We kept records with unusable postcodes for analyses that didn’t need a location.
 
 ## Tools I use
