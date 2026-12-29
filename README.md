@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://enterprise-document-intelligence-hpuelukdub93lz7xdquyc3.streamlit.app/"><img src="https://img.shields.io/badge/Live_demo-Document_Q%26A_app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo: document Q&A app"></a>
-  <a href="https://www.linkedin.com/in/olatunji-oluwatobi-samuel-1029532b1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/oluwatobi-olatunji-1029532b1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
 </p>
 
 I build AI systems that turn raw data into decisions people can check. My recent work includes LLM agents that triage network intrusion alerts, a RAG app that answers questions from company reports with page citations, and machine learning models that flag customers likely to leave. I care most about proving a system works: tracing every answer to its source, testing against held-out data, and reporting results plainly, including where a model falls short.
